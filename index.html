@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Content Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Academic Writing Workspace</p>
+        <h1>Research Paper Content Generator</h1>
+        <p class="intro">
+          Generate structured academic research paper content from a topic using a formal,
+          research-oriented writing style.
+        </p>
+      </div>
+      <div class="hero-card">
+        <p class="card-label">Generated sections</p>
+        <p>Title, Abstract, Introduction, Literature Review, Methodology, Results &amp; Discussion, and Conclusion.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <form id="generator-form" class="generator-form">
+        <label for="topic">Topic</label>
+        <textarea
+          id="topic"
+          name="topic"
+          rows="4"
+          placeholder="Example: Artificial intelligence for early disease detection in public healthcare systems"
+          required
+        ></textarea>
+
+        <div class="actions">
+          <button type="submit">Generate Content</button>
+          <button type="button" id="copy-button" class="ghost">Copy Output</button>
+          <button type="button" id="sample-button" class="ghost">Load Sample</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel output-panel">
+      <div class="output-header">
+        <h2>Generated Paper Content</h2>
+        <p id="status-text">Enter a topic to generate academic content.</p>
+      </div>
+      <article id="output" class="output empty">
+        <p>Your generated paper sections will appear here.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

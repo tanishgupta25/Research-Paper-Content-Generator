@@ -1,0 +1,9 @@
+{
+  "name": "research-content-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Localhost project for generating structured academic research paper content.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
